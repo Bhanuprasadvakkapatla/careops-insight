@@ -1,0 +1,12 @@
+Locations | PASS | 3 unique IDs and names, all references valid
+Service Lines | PASS | 5 unique IDs and names, all references valid
+Cost Centers | PASS | 8 unique IDs and names, all references valid
+Supply Categories | PASS | 10 unique IDs and names, all references valid
+Budget periods | PASS | 36 consecutive unique periods • Jan 2024 to Dec 2026
+monthly_operations | PASS | 4,320 rows at expected grain
+supply_usage | PASS | 43,200 rows at expected grain
+facts | PASS | 4,320 rows at expected grain
+Supply Expense | PASS | Absolute difference $0.00 • tolerance $0.01
+Net Revenue | PASS | Absolute difference $0.00 • tolerance $0.01
+Budget Expense | PASS | Absolute difference $0.00 • tolerance $0.01
+Source cost center | WARN | Nov 2026 • North Campus / Surgery • CC-X unmapped. Retained using generator key 8 (Rehabilitation). Verify upstream code.
